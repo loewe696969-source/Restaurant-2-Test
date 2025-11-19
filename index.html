@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant 2 Beispiel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">LA Restaurant</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über uns</a></li>
+                <li><a href="#menu" class="nav-link">Menü</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-image-container">
+            <img src="https://images.unsplash.com/photo-1643101570532-88c8ecc07c1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmaW5lJTIwZGluaW5nJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDF8fHx8MTc2MzU4MzEzOXww&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Restaurant Interior" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">LA Restaurant</h1>
+            <p class="hero-subtitle">Erleben Sie kulinarische Exzellenz in eleganter Atmosphäre</p>
+            <button class="hero-button" onclick="scrollToSection('menu')">Unser Menü entdecken</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-from-left">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1658921034679-0d9e999ddc43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaGVmJTIwY29va2luZyUyMHByb2Zlc3Npb25hbHxlbnwxfHx8fDE3NjM1MTk1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Chef Cooking">
+                    </div>
+                    <div class="decorative-box"></div>
+                </div>
+                <div class="about-content animate-from-right">
+                    <p class="section-label">Unsere Geschichte</p>
+                    <h2 class="section-title">Tradition trifft Innovation</h2>
+                    <p class="about-text">
+                        Seit über 20 Jahren steht La Restaurant für exzellente Küche und unvergleichlichen Service. Unser Küchenchef kombiniert klassische französische Techniken mit modernen kulinarischen Innovationen.
+                    </p>
+                    <p class="about-text">
+                        Jedes Gericht wird mit Leidenschaft und Sorgfalt aus den besten regionalen und saisonalen Zutaten zubereitet. Wir laden Sie ein, Teil unserer kulinarischen Reise zu werden.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat">
+                            <div class="stat-number">20+</div>
+                            <p class="stat-label">Jahre Erfahrung</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">150+</div>
+                            <p class="stat-label">Gerichte</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">3</div>
+                            <p class="stat-label">Sterne</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="menu-background"></div>
+        <div class="container">
+            <div class="menu-header animate-from-top">
+                <p class="section-label">Unsere Speisekarte</p>
+                <h2 class="section-title">Kulinarische Meisterwerke</h2>
+            </div>
+            <div class="menu-grid">
+                <!-- Vorspeisen -->
+                <div class="menu-card animate-from-top" style="animation-delay: 0.2s">
+                    <h3 class="menu-category">Vorspeisen</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Gänseleber-Terrine</h4>
+                                <span class="price">24€</span>
+                            </div>
+                            <p class="menu-description">Mit Feigenmarmelade und Brioche</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Jakobsmuscheln</h4>
+                                <span class="price">28€</span>
+                            </div>
+                            <p class="menu-description">Auf Erbsenpüree mit Trüffel</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Rindercarpaccio</h4>
+                                <span class="price">22€</span>
+                            </div>
+                            <p class="menu-description">Mit Rucola und Parmesan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hauptgerichte -->
+                <div class="menu-card animate-from-bottom" style="animation-delay: 0.4s">
+                    <h3 class="menu-category">Hauptgerichte</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Lammrücken</h4>
+                                <span class="price">42€</span>
+                            </div>
+                            <p class="menu-description">Mit Rosmarin-Jus und Gratin Dauphinois</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Seeteufel</h4>
+                                <span class="price">38€</span>
+                            </div>
+                            <p class="menu-description">Auf Safranrisotto mit Meeresfrüchten</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Entenbrust</h4>
+                                <span class="price">36€</span>
+                            </div>
+                            <p class="menu-description">Mit Orangensauce und glasiertem Gemüse</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card animate-from-top" style="animation-delay: 0.6s">
+                    <h3 class="menu-category">Desserts</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Crème Brûlée</h4>
+                                <span class="price">12€</span>
+                            </div>
+                            <p class="menu-description">Klassisch mit Vanille</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Schokoladen-Fondant</h4>
+                                <span class="price">14€</span>
+                            </div>
+                            <p class="menu-description">Mit Vanilleeis</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Tarte Tatin</h4>
+                                <span class="price">13€</span>
+                            </div>
+                            <p class="menu-description">Hausgemacht mit Sahne</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery-header animate-from-top">
+                <p class="section-label">Impressionen</p>
+                <h2 class="section-title">Unsere Galerie</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-from-left">
+                    <img src="https://images.unsplash.com/photo-1755811248279-1ab13b7d4384?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwZm9vZCUyMHBsYXRpbmd8ZW58MXx8fHwxNzYzNTY3MDkwfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Gourmet Dish">
+                    <div class="gallery-overlay">
+                        <p>Gourmet Dish 1</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-from-right" style="animation-delay: 0.15s">
+                    <img src="https://images.unsplash.com/photo-1743793055775-3c07ab847ad0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwcmVzdGF1cmFudCUyMGF0bW9zcGhlcmV8ZW58MXx8fHwxNzYzNTgzMTM5fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Restaurant Atmosphere">
+                    <div class="gallery-overlay">
+                        <p>Restaurant Atmosphere</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-from-bottom" style="animation-delay: 0.3s">
+                    <img src="https://images.unsplash.com/photo-1586718520704-f7f9db04b8c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3aW5lJTIwZGluaW5nJTIwZWxlZ2FudHxlbnwxfHx8fDE3NjM1NzM2MjV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Wine Selection">
+                    <div class="gallery-overlay">
+                        <p>Wine Selection</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-from-top" style="animation-delay: 0.45s">
+                    <img src="https://images.unsplash.com/photo-1640703935937-5e6ec134977d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwdGFibGUlMjBzZXR0aW5nfGVufDF8fHx8MTc2MzU2OTYzOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Table Setting">
+                    <div class="gallery-overlay">
+                        <p>Table Setting</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-from-left" style="animation-delay: 0.6s">
+                    <img src="https://images.unsplash.com/photo-1643101570532-88c8ecc07c1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmaW5lJTIwZGluaW5nJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDF8fHx8MTc2MzU4MzEzOXww&ixlib=rb-4.1.0&q=80&w=1080"
+                        alt="Fine Dining Interior">
+                    <div class="gallery-overlay">
+                        <p>Fine Dining Interior</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-from-right" style="animation-delay: 0.75s">
+                    <img src="https://images.unsplash.com/photo-1658921034679-0d9e999ddc43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaGVmJTIwY29va2luZyUyMHByb2Zlc3Npb25hbHxlbnwxfHx8fDE3NjM1MTk1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Chef at Work">
+                    <div class="gallery-overlay">
+                        <p>Chef at Work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-header animate-from-top">
+                <p class="section-label">Besuchen Sie uns</p>
+                <h2 class="section-title">Kontakt & Reservierung</h2>
+            </div>
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info animate-from-left">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>Gourmetstraße 12345<br>12345 Berlin</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Telefon</h3>
+                            <p>+49 30 123456789</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>E-Mail</h3>
+                            <p>info@larestaurant.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Öffnungszeiten</h3>
+                            <p>Di - Sa: 18:00 - 23:00 Uhr<br>So - Mo: Geschlossen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reservation Form -->
+                <div class="reservation-form animate-from-right">
+                    <h3>Tisch reservieren</h3>
+                    <form id="reservationForm">
+                        <input type="text" placeholder="Ihr Name" required>
+                        <input type="email" placeholder="Ihre E-Mail" required>
+                        <input type="tel" placeholder="Ihre Telefonnummer" required>
+                        <div class="form-row">
+                            <input type="date" required>
+                            <input type="time" required>
+                        </div>
+                        <select required>
+                            <option value="">Anzahl Personen</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 Personen</option>
+                            <option value="3">3 Personen</option>
+                            <option value="4">4 Personen</option>
+                            <option value="5+">5+ Personen</option>
+                        </select>
+                        <textarea placeholder="Besondere Wünsche" rows="3"></textarea>
+                        <button type="submit" class="submit-button">Reservierung anfragen</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>&copy; 2025 Restaurant. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
